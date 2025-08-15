@@ -22,7 +22,7 @@ python app.py
 
 ## 🐳 Build & Run with Docker
 ```bash
-# Build image (replace seny2022 with your Docker Hub username if you want to push later)
+# Build image 
 docker build -t simple-flask-docker:latest .
 
 # Run container
